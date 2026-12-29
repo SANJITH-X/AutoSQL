@@ -1,0 +1,142 @@
+[
+  {
+    "id": 384,
+    "name": "Customer_384",
+    "region": "South",
+    "completed_orders_2026": 92,
+    "total_spent": 987646.82
+  },
+  {
+    "id": 155,
+    "name": "Customer_155",
+    "region": "East",
+    "completed_orders_2026": 79,
+    "total_spent": 856359.17
+  },
+  {
+    "id": 377,
+    "name": "Customer_377",
+    "region": "East",
+    "completed_orders_2026": 84,
+    "total_spent": 832208.87
+  },
+  {
+    "id": 53,
+    "name": "Customer_53",
+    "region": "North",
+    "completed_orders_2026": 97,
+    "total_spent": 815742.51
+  },
+  {
+    "id": 51,
+    "name": "Customer_51",
+    "region": "West",
+    "completed_orders_2026": 75,
+    "total_spent": 786620.68
+  },
+  {
+    "id": 176,
+    "name": "Customer_176",
+    "region": "East",
+    "completed_orders_2026": 70,
+    "total_spent": 782597.53
+  },
+  {
+    "id": 297,
+    "name": "Customer_297",
+    "region": "East",
+    "completed_orders_2026": 85,
+    "total_spent": 769427.14
+  },
+  {
+    "id": 249,
+    "name": "Customer_249",
+    "region": "East",
+    "completed_orders_2026": 79,
+    "total_spent": 765737.21
+  },
+  {
+    "id": 305,
+    "name": "Customer_305",
+    "region": "North",
+    "completed_orders_2026": 81,
+    "total_spent": 764602.55
+  },
+  {
+    "id": 293,
+    "name": "Customer_293",
+    "region": "South",
+    "completed_orders_2026": 72,
+    "total_spent": 760925.06
+  },
+  {
+    "id": 300,
+    "name": "Customer_300",
+    "region": "North",
+    "completed_orders_2026": 68,
+    "total_spent": 760592.6
+  },
+  {
+    "id": 141,
+    "name": "Customer_141",
+    "region": "North",
+    "completed_orders_2026": 81,
+    "total_spent": 756512.32
+  },
+  {
+    "id": 339,
+    "name": "Customer_339",
+    "region": "North",
+    "completed_orders_2026": 65,
+    "total_spent": 755988.62
+  },
+  {
+    "id": 407,
+    "name": "Customer_407",
+    "region": "West",
+    "completed_orders_2026": 71,
+    "total_spent": 755430.43
+  },
+  {
+    "id": 360,
+    "name": "Customer_360",
+    "region": "South",
+    "completed_orders_2026": 73,
+    "total_spent": 748953.65
+  },
+  {
+    "id": 5,
+    "name": "Customer_5",
+    "region": "North",
+    "completed_orders_2026": 74,
+    "total_spent": 747117.02
+  },
+  {
+    "id": 451,
+    "name": "Customer_451",
+    "region": "West",
+    "completed_orders_2026": 70,
+    "total_spent": 746987.53
+  },
+  {
+    "id": 414,
+    "name": "Customer_414",
+    "region": "East",
+    "completed_orders_2026": 84,
+    "total_spent": 740608.32
+  },
+  {
+    "id": 211,
+    "name": "Customer_211",
+    "region": "East",
+    "completed_orders_2026": 81,
+    "total_spent": 739760.82
+  },
+  {
+    "id": 281,
+    "name": "Customer_281",
+    "region": "North",
+    "completed_orders_2026": 73,
+    "total_spent": 736587.72
+  }
+]
